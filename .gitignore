@@ -1,0 +1,26 @@
+# Environnements virtuels
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Modèles volumineux
+*.h5
+*.keras
+
+# Résultats générés
+results/models/
+results/plots/
+results/feature_maps/
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+desktop.ini

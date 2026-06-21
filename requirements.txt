@@ -1,0 +1,17 @@
+torch
+torchvision
+torchaudio
+
+numpy
+pandas
+matplotlib
+seaborn
+
+scikit-learn
+
+streamlit
+
+nltk
+sacrebleu
+
+plotly
